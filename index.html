@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivam | Full-Stack Developer & AI Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Cursor glow effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>Shivam<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta">Hire Me</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Available for opportunities
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-greeting">Hi, I'm</span>
+                <span class="hero-name">Shivam</span>
+            </h1>
+            <div class="hero-roles">
+                <span class="role-text" id="roleText"></span>
+                <span class="role-cursor">|</span>
+            </div>
+            <p class="hero-description">
+                I build <strong>enterprise-grade AI applications</strong>, scalable microservices, and 
+                production-ready systems. From intelligent DevOps agents to real-time telecom platforms — 
+                I turn complex ideas into deployed products.
+            </p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="47">0</span>
+                    <span class="stat-label">Projects Built</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="200">0</span>
+                    <span class="stat-label">DSA Problems</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="5">0</span>
+                    <span class="stat-label">Star Java (HR)</span>
+                </div>
+            </div>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">
+                    <span>View Projects</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="./Shivam_Resume.pdf" download class="btn btn-secondary">
+                    <i class="fas fa-download"></i>
+                    <span>Download Resume</span>
+                </a>
+                <a href="https://github.com/shivamp9381" target="_blank" class="btn btn-ghost">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="code-window">
+                <div class="code-header">
+                    <div class="code-dots">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <span class="code-title">shivam.java</span>
+                </div>
+                <pre class="code-content"><code><span class="code-keyword">public class</span> <span class="code-class">Developer</span> {
+
+    <span class="code-keyword">private</span> String name = <span class="code-string">"Shivam"</span>;
+    <span class="code-keyword">private</span> String[] stack = {
+        <span class="code-string">"Java"</span>, <span class="code-string">"Spring Boot"</span>,
+        <span class="code-string">"React"</span>, <span class="code-string">"Python"</span>,
+        <span class="code-string">"Docker"</span>, <span class="code-string">"AI/ML"</span>
+    };
+
+    <span class="code-keyword">public</span> String <span class="code-method">getCurrentFocus</span>() {
+        <span class="code-keyword">return</span> <span class="code-string">"Building AI-Powered</span>
+                <span class="code-string">Enterprise Systems"</span>;
+    }
+}</code></pre>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;about&gt;</span>
+                <h2 class="section-title">Who I Am</h2>
+                <p class="section-subtitle">A developer who ships products, not just code</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <div class="about-photo">
+                        <img src="./profile.jpeg" alt="Shivam" class="profile-img">
+                    </div>
+                    <p>I'm a <strong>Full-Stack Developer and AI Engineer</strong> currently pursuing my B.Tech at KIIT University (2022-2026). I specialize in building enterprise-grade applications that leverage AI to solve real-world problems.</p>
+                    <p>My journey spans from solving <strong>200+ DSA problems</strong> to architecting full-blown enterprise platforms — from <strong>AI-powered DevOps agents</strong> that auto-generate deployment configs to <strong>telecom NOC platforms</strong> that reduce incident resolution time by 25%.</p>
+                    <p>I believe in writing clean, scalable code and deploying it with confidence. Every project I build goes from idea to production with proper architecture, testing, and containerization.</p>
+                    <div class="about-highlights">
+                        <div class="highlight-card">
+                            <i class="fas fa-building"></i>
+                            <span>Enterprise Systems</span>
+                        </div>
+                        <div class="highlight-card">
+                            <i class="fas fa-robot"></i>
+                            <span>AI/LLM Integration</span>
+                        </div>
+                        <div class="highlight-card">
+                            <i class="fas fa-server"></i>
+                            <span>Microservices</span>
+                        </div>
+                        <div class="highlight-card">
+                            <i class="fas fa-docker"></i>
+                            <span>DevOps & Cloud</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-cards">
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <h4>Education</h4>
+                        <p>B.Tech, KIIT University, 8.61 CGPA</p>
+                        <span class="info-date">2022 - 2026</span>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-trophy"></i></div>
+                        <h4>HackerRank</h4>
+                        <p>5⭐ Java | 3⭐ Problem Solving</p>
+                        <span class="info-date">200+ Problems Solved</span>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-users"></i></div>
+                        <h4>Community</h4>
+                        <p>Core ML Member, UiPath Students Community</p>
+                        <span class="info-date">Jul 2024 - Dec 2025</span>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-certificate"></i></div>
+                        <h4>Certifications</h4>
+                        <p>C and Data Structures - Kareer School, KIIT</p>
+                        <span class="info-date">June 2024</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;experience&gt;</span>
+                <h2 class="section-title">Work Experience</h2>
+                <p class="section-subtitle">Building real products at real companies</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Java Developer Intern</h3>
+                                <p class="company"><!-- REPLACE WITH YOUR COMPANY NAME --> Your Company Name — Bengaluru, India</p>
+                            </div>
+                            <span class="timeline-date">2025</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Built scalable <strong>Java Spring Boot microservices</strong> powering REST APIs and optimized PostgreSQL queries for lower latency</li>
+                            <li>Delivered production-ready features through <strong>CI/CD, cloud deployments, code reviews</strong> and Agile collaboration</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>CI/CD</span><span>Microservices</span><span>Agile</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3>Web Development Intern</h3>
+                                <p class="company">ParadoxInnovator — Bhubaneswar, India</p>
+                            </div>
+                            <span class="timeline-date">Dec 2024 - Jan 2025</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Developed and deployed a responsive <strong>MERN Stack</strong> web application on Hostinger with optimized frontend performance</li>
+                            <li>Built REST APIs, integrated MongoDB, and resolved production issues to improve application reliability</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>MERN Stack</span><span>MongoDB</span><span>React</span><span>Node.js</span><span>REST APIs</span><span>Hostinger</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;projects&gt;</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">Enterprise-grade applications built from scratch</p>
+            </div>
+            <div class="projects-grid">
+                <!-- TelecomOps AI -->
+                <div class="project-card featured">
+                    <div class="project-card-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-satellite-dish"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/shivamp9381/telecomops-ai" target="_blank"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">TelecomOps AI</h3>
+                    <p class="project-subtitle">Enterprise Telecom Network Operations Center</p>
+                    <p class="project-description">AI-powered NOC platform with real-time monitoring, alarm management, automated root cause analysis, and escalation engine. Reduced MTTR by 25% using async processing.</p>
+                    <ul class="project-features">
+                        <li>AI Root Cause Analysis via Groq/Llama 3</li>
+                        <li>Real-time WebSocket dashboard</li>
+                        <li>Automated SLA escalation engine</li>
+                        <li>JWT auth with role-based access</li>
+                        <li>Prometheus + Grafana monitoring</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>Java 21</span><span>Spring Boot</span><span>React</span><span>MongoDB</span><span>Redis</span><span>Docker</span><span>Groq AI</span>
+                    </div>
+                </div>
+
+                <!-- DevOpsPilot -->
+                <div class="project-card featured">
+                    <div class="project-card-glow"></div>
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-cogs"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/shivamp9381/devopspilot" target="_blank"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">DevOpsPilot AI</h3>
+                    <p class="project-subtitle">AI-Powered DevOps Asset Generator</p>
+                    <p class="project-description">Analyzes any GitHub repository and auto-generates production-ready Dockerfiles, docker-compose configs, CI/CD pipelines, and deployment guides powered by Groq AI.</p>
+                    <ul class="project-features">
+                        <li>Auto tech-stack detection (10+ frameworks)</li>
+                        <li>AI-powered config generation</li>
+                        <li>GitHub URL & ZIP upload analysis</li>
+                        <li>Secure backend with retry logic</li>
+                        <li>Rule-based fallback without API key</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span>Java 17</span><span>Spring Boot</span><span>Groq AI</span><span>Docker</span><span>JGit</span><span>Thymeleaf</span>
+                    </div>
+                </div>
+
+                <!-- Video Face Recognizer -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-video"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/shivamp9381/video_face_recognizer_backend" target="_blank"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Video Face Recognizer</h3>
+                    <p class="project-subtitle">Real-Time Face Recognition System</p>
+                    <p class="project-description">Full-stack face detection and recognition application with Python CV backend and JavaScript frontend for live video stream processing.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>OpenCV</span><span>JavaScript</span><span>Face Recognition</span>
+                    </div>
+                </div>
+
+                <!-- ChatterBoxx -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-comments"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/shivamp9381/chatterboxx" target="_blank"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">ChatterBoxx</h3>
+                    <p class="project-subtitle">Real-Time Messaging Platform</p>
+                    <p class="project-description">Full-stack chat application with Java Spring Boot backend and React frontend, featuring real-time WebSocket communication.</p>
+                    <div class="project-tech">
+                        <span>Java</span><span>Spring Boot</span><span>JavaScript</span><span>WebSocket</span>
+                    </div>
+                </div>
+
+                <!-- CureIt -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-heartbeat"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/shivamp9381/CureIt_frontend" target="_blank"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">CureIt</h3>
+                    <p class="project-subtitle">Healthcare Appointment Platform</p>
+                    <p class="project-description">Healthcare management system for booking appointments with patient management features. Deployed on Vercel with dedicated frontend/backend architecture.</p>
+                    <div class="project-tech">
+                        <span>React</span><span>Node.js</span><span>JavaScript</span><span>Vercel</span>
+                    </div>
+                </div>
+
+                <!-- Capital Reallocation -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+                        <div class="project-links">
+                            <a href="https://github.com/shivamp9381/capital-reallocation-analyzer" target="_blank"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Capital Reallocation Analyzer</h3>
+                    <p class="project-subtitle">Financial Analysis Tool</p>
+                    <p class="project-description">Python-based financial analysis tool for optimizing capital allocation strategies with data-driven insights.</p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Data Analysis</span><span>DevContainer</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="projects-more">
+                <a href="https://github.com/shivamp9381?tab=repositories" target="_blank" class="btn btn-secondary">
+                    <span>View All 47+ Projects</span>
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;skills&gt;</span>
+                <h2 class="section-title">Technical Arsenal</h2>
+                <p class="section-subtitle">Technologies I work with daily</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Languages</h3>
+                    <div class="skill-tags">
+                        <div class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">Java</div>
+                        <div class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">Python</div>
+                        <div class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">JavaScript</div>
+                        <div class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript">TypeScript</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-server"></i> Backend</h3>
+                    <div class="skill-tags">
+                        <div class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot">Spring Boot</div>
+                        <div class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">Node.js</div>
+                        <div class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express">Express.js</div>
+                        <div class="skill-tag"><i class="fas fa-plug"></i>REST APIs</div>
+                        <div class="skill-tag"><i class="fas fa-cubes"></i>Microservices</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-palette"></i> Frontend</h3>
+                    <div class="skill-tags">
+                        <div class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">React.js</div>
+                        <div class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">HTML5</div>
+                        <div class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">CSS3</div>
+                        <div class="skill-tag"><i class="fas fa-wind"></i>TailwindCSS</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-database"></i> Databases</h3>
+                    <div class="skill-tags">
+                        <div class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL">PostgreSQL</div>
+                        <div class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB">MongoDB</div>
+                        <div class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">MySQL</div>
+                        <div class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis">Redis</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-cloud"></i> DevOps & Tools</h3>
+                    <div class="skill-tags">
+                        <div class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker">Docker</div>
+                        <div class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes">Kubernetes</div>
+                        <div class="skill-tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">Git</div>
+                        <div class="skill-tag"><i class="fas fa-stream"></i>Kafka</div>
+                        <div class="skill-tag"><i class="fas fa-rocket"></i>CI/CD</div>
+                        <div class="skill-tag"><i class="fas fa-fire"></i>Prometheus</div>
+                        <div class="skill-tag"><i class="fas fa-chart-area"></i>Grafana</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-brain"></i> Core CS & AI</h3>
+                    <div class="skill-tags">
+                        <div class="skill-tag"><i class="fas fa-sitemap"></i>DSA</div>
+                        <div class="skill-tag"><i class="fas fa-project-diagram"></i>System Design</div>
+                        <div class="skill-tag"><i class="fas fa-shapes"></i>OOP</div>
+                        <div class="skill-tag"><i class="fas fa-robot"></i>AI/LLM</div>
+                        <div class="skill-tag"><i class="fas fa-network-wired"></i>Computer Networks</div>
+                        <div class="skill-tag"><i class="fas fa-microchip"></i>Operating Systems</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;contact&gt;</span>
+                <h2 class="section-title">Let's Connect</h2>
+                <p class="section-subtitle">I'm actively looking for opportunities. Let's build something great together.</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fab fa-github"></i></div>
+                        <div>
+                            <h4>GitHub</h4>
+                            <a href="https://github.com/shivamp9381" target="_blank">github.com/shivamp9381</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/shivam-pandey-b1a596257/" target="_blank">linkedin.com/in/shivam-pandey</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:shivampandey9381@gmail.com">shivampandey9381@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>India (Open to Remote/Relocation)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cta">
+                    <div class="cta-box">
+                        <h3>Ready to hire a developer who ships?</h3>
+                        <p>I bring enterprise-level thinking, AI expertise, and a strong foundation in DSA & system design. Let's talk about how I can add value to your team.</p>
+                        <div class="cta-buttons">
+                            <a href="mailto:shivampandey9381@gmail.com" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i>
+                                <span>Send Email</span>
+                            </a>
+                            <a href="https://github.com/shivamp9381" target="_blank" class="btn btn-secondary">
+                                <i class="fab fa-github"></i>
+                                <span>View GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Shivam. Designed & Built with ❤️</p>
+                <div class="footer-links">
+                    <a href="https://github.com/shivamp9381" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/shivam-pandey-b1a596257/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:shivampandey9381@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
